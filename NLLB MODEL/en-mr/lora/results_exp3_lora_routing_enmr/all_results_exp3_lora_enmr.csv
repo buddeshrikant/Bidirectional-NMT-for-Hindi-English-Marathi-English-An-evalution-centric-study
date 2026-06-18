@@ -1,0 +1,9 @@
+model,direction,direction_label,lora_module,n_sentences,time_seconds,throughput_sent_per_sec,BLEU,chrF++,TER,BLEU_bp,BERTScore_P,BERTScore_R,BERTScore_F1,COMET
+base,en-mr,EN→Marathi,none,24338,2181.29,11.16,20.7452,38.0642,87.4748,0.9734,0.7824,0.7783,0.7799,0.6634
+base_ext,en-mr,EN→Marathi,LoRA-A,1400,117.46,11.92,24.8333,44.23,72.9733,0.9404,0.8431,0.8329,0.8377,0.7322
+base,mr-en,Marathi→EN,none,24338,1809.06,13.45,21.9253,41.9689,74.0541,0.8734,0.8052,0.7915,0.7977,0.7414
+base_ext,mr-en,Marathi→EN,LoRA-B,1400,97.92,14.3,36.6124,58.1985,52.3782,0.9579,0.899,0.891,0.8949,0.8723
+lora-routing-mr,en-mr,EN→Marathi,LoRA-A,24338,3188.36,7.63,27.3192,43.6224,77.4349,0.934,0.8005,0.7939,0.7967,0.6655
+lora-routing-mr_ext,en-mr,EN→Marathi,LoRA-A,1400,172.39,8.12,24.792,43.7294,72.8914,0.9224,0.8406,0.8298,0.8349,0.7159
+lora-routing-mr,mr-en,Marathi→EN,LoRA-B,24338,2707.99,8.99,26.5269,45.9634,68.0664,0.8532,0.8163,0.8009,0.808,0.7475
+lora-routing-mr_ext,mr-en,Marathi→EN,LoRA-B,1400,150.94,9.28,35.8758,58.1119,54.9251,0.9919,0.8936,0.8902,0.8918,0.8675

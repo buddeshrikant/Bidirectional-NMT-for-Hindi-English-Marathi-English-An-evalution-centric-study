@@ -1,0 +1,5 @@
+Metric,Base_Model,FineTuned_Model,Improvement
+BLEU,25.3733,30.1499,+4.7766 ✅
+TER,69.7570,63.5795,+6.1775 ✅
+chrF,48.7693,51.9721,+3.2028 ✅
+BERTScore_F1,0.8097,0.8200,+0.0102 ✅

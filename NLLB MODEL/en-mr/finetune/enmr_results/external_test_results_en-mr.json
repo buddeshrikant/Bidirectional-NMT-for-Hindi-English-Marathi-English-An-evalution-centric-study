@@ -1,0 +1,32 @@
+[
+  {
+    "model": "base",
+    "direction": "en-mr",
+    "n_sentences": 1400,
+    "time_seconds": 116.39,
+    "throughput_sent_per_sec": 12.03,
+    "BLEU": 24.8333,
+    "chrF": 48.309,
+    "TER": 72.9733,
+    "BLEU_bp": 0.9404,
+    "BERTScore_P": 0.8431,
+    "BERTScore_R": 0.8329,
+    "BERTScore_F1": 0.8377,
+    "COMET": 0.7322
+  },
+  {
+    "model": "fine-tuned",
+    "direction": "en-mr",
+    "n_sentences": 1400,
+    "time_seconds": 116.2,
+    "throughput_sent_per_sec": 12.05,
+    "BLEU": 26.0819,
+    "chrF": 48.2836,
+    "TER": 72.5366,
+    "BLEU_bp": 0.9317,
+    "BERTScore_P": 0.8415,
+    "BERTScore_R": 0.8297,
+    "BERTScore_F1": 0.8353,
+    "COMET": 0.7149
+  }
+]

@@ -1,0 +1,6 @@
+raw data/en-hi-anuvaad-stratified.csv
+checkpoint-*/
+*.pt
+desktop.ini
+__pycache__/
+*.pyc

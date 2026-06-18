@@ -1,0 +1,3 @@
+model,direction,n_sentences,time_seconds,throughput_sent_per_sec,BLEU,chrF,TER,BLEU_bp,BERTScore_P,BERTScore_R,BERTScore_F1,COMET
+base,hi-en,24202,1851.37,13.07,28.6511,50.58,66.5337,0.9259,0.8308,0.8191,0.8245,0.7989
+fine-tuned,hi-en,24202,1882.07,12.86,37.6503,56.1592,57.8298,0.9102,0.8492,0.8357,0.842,0.8031

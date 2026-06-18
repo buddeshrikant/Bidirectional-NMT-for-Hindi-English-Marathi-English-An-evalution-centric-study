@@ -1,0 +1,54 @@
+# ==============================================================================
+# Requirements — Bidirectional NMT for Hindi-English / Marathi-English
+# (Evaluation-Centric Study)
+#
+# Install:
+#   1) Install PyTorch separately first, matching your CUDA version, e.g.:
+#        pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#   2) Then: pip install -r requirements.txt
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# SHARED — dataset cleaning + both model families
+# ------------------------------------------------------------------------------
+pandas
+numpy
+tqdm
+transformers>=4.40
+datasets
+sacrebleu
+bert-score
+matplotlib
+
+# ------------------------------------------------------------------------------
+# INDICTRANS2 SECTION (dataset-cleaning.ipynb output -> enhi_anuvaad.ipynb)
+# ------------------------------------------------------------------------------
+accelerate
+peft
+bitsandbytes
+sentencepiece
+protobuf
+scikit-learn
+evaluate
+tensorboard
+huggingface_hub
+openpyxl
+xlrd
+# IndicTransToolkit is not on PyPI — installed directly from GitHub:
+git+https://github.com/VarunGumma/IndicTransToolkit
+
+# ------------------------------------------------------------------------------
+# NLLB SECTION (nllbfinetune_enhn.py — full fine-tune,
+#               nllb_exp3_lora_routing_enhi.py — LoRA Routing architecture)
+# ------------------------------------------------------------------------------
+# peft is already listed above (IndicTrans2 section) — LoRA Routing reuses it.
+unbabel-comet
+
+# ------------------------------------------------------------------------------
+# NOTES
+# ------------------------------------------------------------------------------
+# - unbabel-comet pulls in pytorch-lightning. The first COMET run downloads and
+#   caches the Unbabel/wmt22-comet-da checkpoint (~2.5GB) unless COMET_PATH in
+#   the NLLB scripts already points at a checkpoint you've cached locally.
+# - bitsandbytes is only needed if you enable quantized loading for IndicTrans2;
+#   safe to keep installed even if unused.
